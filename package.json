@@ -1,0 +1,7 @@
+{
+  "name": "asceneifound-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Scene I Found — static site with a Vercel Serverless Function (/api/contact) for the contact form."
+}
